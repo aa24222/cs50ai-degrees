@@ -21,9 +21,9 @@ Ensure Python 3 is installed.
 Place the provided CSV files (people.csv, movies.csv, stars.csv) in a directory such as large/ or small/.
 
 Run the program:
-
+``` bash
 python degrees.py large
-
+```
 
 Enter two actor names when prompted.
 
